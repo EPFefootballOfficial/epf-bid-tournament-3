@@ -94,7 +94,7 @@ function draw(){
 }
 </script>
 <script>
-const API="https://taxyrewtmxobbhfpzcrt.supabase.co/rest/v1/",K="sb_publishable_7rEsjRZGaB-T8250uEq-Jw_7a3u6848";
+const API="https://tqtqzwcrqryujctidmjs.supabase.co/rest/v1/",K="sb_publishable_qGd6yO0pQClD-M9H9px_EA_d0O4v0Di";
 const NAMES=T.map(t=>t[0]);let rev=0,prev="",token=null,phv=null,H=[],R=[],busy=false;
 try{const x=JSON.parse(sessionStorage.epfMe);me=x.me;token=x.token}catch{}
 const rpc=async(f,a={})=>{const r=await fetch(API+"rpc/"+f,{method:"POST",headers:{apikey:K,"Content-Type":"application/json"},body:JSON.stringify(a)});if(!r.ok)throw r.status;return r.json()};
